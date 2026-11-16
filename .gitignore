@@ -1,0 +1,40 @@
+# ---- Secrets / credentials (never commit) ----
+token.dpapi
+*.dpapi
+*.token
+*.key
+*.pem
+.env
+.env.*
+**/.cloudflared/
+cert.json
+*credentials*.json
+
+# ---- Runtime state ----
+address.txt
+*.pid
+*.session.json
+*.log
+
+# ---- Screenshots / captures ----
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# ---- Binaries & downloaded dependencies ----
+*.exe
+*.dll
+*.zip
+tool/uv/
+tool/python/
+tool/cache/
+node_modules/
+.venv/
+__pycache__/
+npm-cache/
+
+# ---- Personal / editor config ----
+.obsidian/
+.vscode/
+*.local.*
